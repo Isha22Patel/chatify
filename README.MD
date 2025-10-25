@@ -135,6 +135,9 @@ Vite usually serves at `http://localhost:5173`.
   - If Cloudinary credentials are set in `backend/.env`, images are uploaded to Cloudinary and the DB stores the returned URL.
   - If Cloudinary is NOT configured, the server stores the base64 image string (development fallback). This is useful for local testing but not recommended for production.
 
+  ![alt text](image.png)
+  ![alt text](image-2.png)
+
 ---
 
 ## Troubleshooting
